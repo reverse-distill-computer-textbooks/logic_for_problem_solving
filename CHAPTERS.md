@@ -1,0 +1,17 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. Introduction](docs/01.md)
+- [2. Representation in Clausal Form](docs/02.md)
+- [3. Top-down and Bottom-up Horn Clause Proof Procedures](docs/03.md)
+- [4. Horn Clause Problem-Solving](docs/04.md)
+- [5. Running Horn clauses as programs](docs/05.md)
+- [6. Planning through state changes](docs/06.md)
+- [7. Resolving complementary literals](docs/07.md)
+- [8. Using a graph to organize resolution](docs/08.md)
+- [9. Global strategies for solving problems](docs/09.md)
+- [10. Clausal notation and ordinary formulas](docs/10.md)
+- [11. Definitions, completion, and negative answers](docs/11.md)
+- [12. Representing provability inside a logic](docs/12.md)
+- [13. Changing a knowledge base without losing track of contradictions](docs/13.md)
+- [Cross-chapter review](docs/review.md)

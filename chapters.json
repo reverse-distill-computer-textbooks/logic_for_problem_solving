@@ -1,0 +1,77 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Introduction",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Representation in Clausal Form",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Top-down and Bottom-up Horn Clause Proof Procedures",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Horn Clause Problem-Solving",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Running Horn clauses as programs",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Planning through state changes",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Resolving complementary literals",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Using a graph to organize resolution",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Global strategies for solving problems",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Clausal notation and ordinary formulas",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Definitions, completion, and negative answers",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Representing provability inside a logic",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Changing a knowledge base without losing track of contradictions",
+    "part": "1979 edition · Chapters"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
